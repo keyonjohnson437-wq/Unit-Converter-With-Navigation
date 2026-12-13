@@ -1,0 +1,42 @@
+# PROJECT 04 – UNIT CONVERTER WITH NAVIGATION
+
+**Domain:** App Development  
+**Technology:** Flutter (Dart)  
+**Development Platform:** DartPad  
+**Project Level:** Intermediate
+
+### 1. Project Description
+Developed a multi-screen Unit Converter application using Flutter. The application allows users to convert different measurement units, including length, weight and temperature, through a simple and user-friendly interface.
+
+### 2. Features Implemented
+1. Length conversion (m, km, mile, cm).
+2. Weight conversion (kg, g, lb).
+3. Temperature conversion (°C, °F, K).
+4. Navigation between screens using Navigator.push.
+5. Dropdown menus for selecting units.
+6. Swap button to switch source and target units.
+7. Automatic conversion results.
+8. Invalid input handling.
+9. Reusable ConverterPage screen.
+10. Results rounded to four decimal places.
+
+### 3. Conversion Test Cases
+
+| Conversion | Expected Result |
+|---|---:|
+| 1 km to m | 1000 |
+| 1 mile to m | 1609.344 |
+| 1 kg to g | 1000 |
+| 100°C to °F | 212 |
+
+### 4. Concepts Learned
+- Navigator.push and screen navigation.
+- Passing data between screens.
+- DropdownButtonFormField.
+- StatefulWidget and setState.
+- Reusable widgets.
+- Conversion functions.
+- Assertions and testing.
+
+### 5. Conclusion
+Successfully developed a multi-screen Unit Converter application using Flutter. This project helped me understand navigation, reusable components, data handling and conversion logic in mobile application development.
